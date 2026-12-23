@@ -2,6 +2,8 @@
 
 # Olá, eu sou o Matheus Monteiro 👋
 
+📄 **[Ver meu currículo completo](https://devmatheusmonteiro.github.io)**
+
 **Desenvolvedor Full Stack** em uma empresa do setor financeiro no Rio de Janeiro, construindo plataformas internas de ponta a ponta: do banco de dados e da API até a interface em React e o servidor onde tudo roda.
 Hoje meu foco é **backend em Python** e **integrações com IA**.
 
@@ -15,12 +17,13 @@ Hoje meu foco é **backend em Python** e **integrações com IA**.
 
 | Área | Tecnologias |
 |---|---|
-| **Backend** | Python, Flask, SQLAlchemy, Flask-SocketIO, APIs REST, Node.js |
-| **Frontend** | React, JavaScript, TypeScript, HTML, CSS |
-| **Dados** | PostgreSQL, pandas, openpyxl, automação de Excel |
+| **Backend** | Python, Flask, SQLAlchemy, Alembic, Celery, Flask-SocketIO, APIs REST, WebSocket |
+| **Frontend** | React, TypeScript, JavaScript, Vite, Tailwind CSS, shadcn/ui, Zustand, TanStack Query |
+| **Dados** | SQL, PostgreSQL, Redis, MinIO, Pandas, ETL de planilhas |
 | **Infra & DevOps** | CI/CD (GitHub Actions), Windows Server, Linux (Ubuntu), Docker, Docker Compose, Nginx, Gunicorn, Caddy, Git |
 | **IA & Automação** | API da Anthropic, Claude Code, agentes com LLM, web scraping, Selenium, Playwright |
-| **Também já usei** | Java, C#, .NET, Spring Boot (projetos acadêmicos) |
+| **Qualidade** | Pytest, Vitest, testes de mutação, Bandit, pip-audit, LGPD |
+| **Também já usei** | Java, C#, .NET, Spring Boot, Node.js (projetos acadêmicos) |
 
 ---
 
@@ -28,20 +31,24 @@ Hoje meu foco é **backend em Python** e **integrações com IA**.
 
 > O código é privado, mas aqui está o que esses sistemas fazem e como foram construídos.
 
-### 🤖 Atendimento via WhatsApp com IA
-Atendimento automatizado no WhatsApp usando LLM, integrado a um scraper que busca dados no portal de um banco parceiro para responder os clientes em tempo real. **Em produção.**
-`Python` `Flask` `API de LLM` `Web scraping` `Docker`
+### 🤖 Automação e validação de CNPJ em portal bancário
+Plataforma de RPA e web scraping no portal de um banco parceiro, com pool de sessões em Selenium funcionando 24 horas por dia, circuit breaker e fila com prioridade. Reescrevi a aquisição de sessões e a taxa de sucesso foi de **61% para 97%**. Oferece API REST e WebSocket para outros sistemas internos e um painel em React com logs em tempo real.
+`Python` `Flask` `Selenium` `PostgreSQL` `Redis` `React` `Docker` `GitHub Actions`
 
-### 🏆 Sistema automatizado de pontuação e relatórios
-Calcula a pontuação dos times de vendas e gera relatórios de desempenho automaticamente a partir dos dados brutos, com processamento paralelo de arquivos Excel.
-`Python` `pandas` `openpyxl` `concurrent.futures`
+### 🏆 Sistema de pontuação automatizado
+Processa as planilhas mensais de pontuação das equipes de vendas com um ETL assíncrono e mostra os resultados em slides nas TVs da empresa, com exportação em PDF e vídeo. A atualização das telas levava semanas e agora leva minutos.
+`Python` `Flask` `Celery` `Pandas` `PostgreSQL` `MinIO` `React` `Playwright`
 
-### 👥 Sistema de cadastro de funcionários do RH (em desenvolvimento)
-Sistema de cadastro e gestão de funcionários para o departamento pessoal.
-`Python` `Flask` `SQLAlchemy` `PostgreSQL` `React`
+### 📊 Automação de comissões
+Ainda como estagiário, automatizei o cálculo mensal de comissões, metas e estornos. O trabalho caiu de semanas para cerca de **15 minutos**.
+`Python` `Pandas` `Flask` `React`
+
+### 👥 Cadastro de colaboradores PF e PJ (em desenvolvimento)
+Sistema que está sendo desenvolvido para a gestão de colaboradores, com dados bancários criptografados, requisitos da LGPD e CI com cobertura mínima de 80% e testes de mutação.
+`Python` `Flask` `Celery` `PostgreSQL` `React` `TypeScript`
 
 ### 🚀 Infraestrutura
-Pipeline de CI/CD com GitHub Actions para o deploy das aplicações. Elas rodam em containers com Docker Compose, em um servidor Windows Server na nuvem que eu mesmo administro.
+CI/CD com GitHub Actions e deploy automático das aplicações em containers com Docker Compose, em um servidor na nuvem que eu mesmo administro.
 
 ---
 
