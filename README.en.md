@@ -41,7 +41,7 @@ Employee registration and management system for the HR department.
 `Python` `Flask` `SQLAlchemy` `PostgreSQL` `React`
 
 ### 🚀 Infrastructure
-CI/CD pipeline with GitHub Actions, deploying to a self-managed Windows Server cloud instance with Docker Compose.
+CI/CD pipeline with GitHub Actions to deploy the applications. They run in containers with Docker Compose on a Windows Server cloud instance that I manage myself.
 
 ---
 
