@@ -2,6 +2,8 @@
 
 # Hi, I'm Matheus Monteiro 👋
 
+📄 **[See my full résumé](https://devmatheusmonteiro.github.io/?lang=en)**
+
 **Full Stack Developer** at a financial services company in Rio de Janeiro, building internal platforms end to end, from the database and API to the React UI and the server it runs on.
 Currently focused on **Python backends** and **AI integrations**.
 
@@ -15,12 +17,13 @@ Currently focused on **Python backends** and **AI integrations**.
 
 | Area | Technologies |
 |---|---|
-| **Backend** | Python, Flask, SQLAlchemy, Flask-SocketIO, REST APIs, Node.js |
-| **Frontend** | React, JavaScript, TypeScript, HTML, CSS |
-| **Data** | PostgreSQL, pandas, openpyxl, Excel automation |
+| **Backend** | Python, Flask, SQLAlchemy, Alembic, Celery, Flask-SocketIO, REST APIs, WebSocket |
+| **Frontend** | React, TypeScript, JavaScript, Vite, Tailwind CSS, shadcn/ui, Zustand, TanStack Query |
+| **Data** | SQL, PostgreSQL, Redis, MinIO, Pandas, spreadsheet ETL |
 | **Infra & DevOps** | CI/CD (GitHub Actions), Windows Server, Linux (Ubuntu), Docker, Docker Compose, Nginx, Gunicorn, Caddy, Git |
 | **AI & Automation** | Anthropic API, Claude Code, LLM agents, web scraping, Selenium, Playwright |
-| **Also worked with** | Java, C#, .NET, Spring Boot (academic projects) |
+| **Quality** | Pytest, Vitest, mutation testing, Bandit, pip-audit, LGPD |
+| **Also worked with** | Java, C#, .NET, Spring Boot, Node.js (academic projects) |
 
 ---
 
@@ -28,20 +31,24 @@ Currently focused on **Python backends** and **AI integrations**.
 
 > The code is private, but here's what these systems do and how they're built.
 
-### 🤖 AI-powered WhatsApp customer service
-Automated customer service on WhatsApp using an LLM, integrated with a scraper that pulls data from a bank partner's portal to answer customers in real time. **Running in production.**
-`Python` `Flask` `LLM API` `Web scraping` `Docker`
+### 🤖 CNPJ automation and validation on a banking portal
+An RPA and web scraping platform on a partner bank's portal, with a Selenium session pool running 24 hours a day, a circuit breaker and a priority queue. I rewrote session acquisition and the success rate went from **61% to 97%**. It exposes a REST and WebSocket API to other internal systems and has a React dashboard with real-time logs.
+`Python` `Flask` `Selenium` `PostgreSQL` `Redis` `React` `Docker` `GitHub Actions`
 
-### 🏆 Automated scoring & reporting system
-Calculates sales team scores and generates performance reports automatically from raw sales data, with parallel processing of Excel files.
-`Python` `pandas` `openpyxl` `concurrent.futures`
+### 🏆 Automated scoring system
+Processes the sales teams' monthly scoring spreadsheets with an asynchronous ETL and shows the results as slides on the company's TVs, with PDF and video export. Updating the screens used to take weeks. Now it takes minutes.
+`Python` `Flask` `Celery` `Pandas` `PostgreSQL` `MinIO` `React` `Playwright`
 
-### 👥 HR employee registration system (in development)
-Employee registration and management system for the HR department.
-`Python` `Flask` `SQLAlchemy` `PostgreSQL` `React`
+### 📊 Commission automation
+While still an intern, I automated the monthly calculation of commissions, targets and chargebacks. The work went from weeks to about **15 minutes**.
+`Python` `Pandas` `Flask` `React`
+
+### 👥 Employee and contractor registry (in development)
+A system being built to manage employees and contractors, with encrypted bank details, LGPD requirements, and CI with 80% minimum coverage and mutation testing.
+`Python` `Flask` `Celery` `PostgreSQL` `React` `TypeScript`
 
 ### 🚀 Infrastructure
-CI/CD pipeline with GitHub Actions to deploy the applications. They run in containers with Docker Compose on a Windows Server cloud instance that I manage myself.
+CI/CD with GitHub Actions and automatic deployment of containerized applications with Docker Compose, on a cloud server I manage myself.
 
 ---
 
