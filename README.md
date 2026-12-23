@@ -1,4 +1,4 @@
-<p align="right">🇧🇷 <b>Português</b> · 🇺🇸 <a href="https://github.com/DevMatheusMonteiro/DevMatheusMonteiro/blob/main/README.en.md">English</a></p>
+<p align="right">🇧🇷 <b>Português</b> · 🇺🇸 <a href="https://github.com/DevMatheusMonteiro/DevMatheusMonteiro/README.en.md">English</a></p>
 
 # Olá, eu sou o Matheus Monteiro 👋
 
