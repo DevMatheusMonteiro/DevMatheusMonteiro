@@ -41,7 +41,7 @@ Sistema de cadastro e gestão de funcionários para o departamento pessoal.
 `Python` `Flask` `SQLAlchemy` `PostgreSQL` `React`
 
 ### 🚀 Infraestrutura
-Pipeline de CI/CD com GitHub Actions e deploy em servidor Windows Server na nuvem, administrado por mim, com Docker Compose.
+Pipeline de CI/CD com GitHub Actions para o deploy das aplicações. Elas rodam em containers com Docker Compose, em um servidor Windows Server na nuvem que eu mesmo administro.
 
 ---
 
