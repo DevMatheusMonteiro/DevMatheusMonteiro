@@ -1,51 +1,41 @@
-<p align="right">🇧🇷 <a href="./README.md">Português</a> · 🇺🇸 <b>English</b></p>
- 
-# Hi, I'm Matheus Monteiro 👋
- 
-**Full Stack Developer** at a financial services company in Rio de Janeiro, building internal platforms end to end, from the database and API to the React UI and the server it runs on.
-Currently focused on **Python backends** and **AI integrations**.
- 
-📚 **Currently learning:** AI-driven software development and architecture (RAG, MCP, fine-tuning, AI agents, prompt and context engineering, LLM evaluation)
- 
-🎓 Systems Analysis and Development @ [Infnet](https://www.infnet.edu.br/) (graduating Dec/2026)
- 
----
- 
-## 🛠️ Tech Stack
- 
-| Area | Technologies |
-|---|---|
-| **Backend** | Python, Flask, SQLAlchemy, Flask-SocketIO, REST APIs, Node.js |
-| **Frontend** | React, JavaScript, TypeScript, HTML, CSS |
-| **Data** | PostgreSQL, pandas, openpyxl, Excel automation |
-| **Infra & DevOps** | CI/CD (GitHub Actions), Windows Server, Linux (Ubuntu), Docker, Docker Compose, Nginx, Gunicorn, Caddy, Git |
-| **AI & Automation** | Anthropic API, Claude Code, LLM agents, web scraping, Selenium, Playwright |
-| **Also worked with** | Java, C#, .NET, Spring Boot (academic projects) |
- 
----
- 
-## 💼 What I've built at work
- 
-> The code is private, but here's what these systems do and how they're built.
- 
-### 🤖 AI-powered WhatsApp customer service
-Automated customer service on WhatsApp using an LLM, integrated with a scraper that pulls data from a bank partner's portal to answer customers in real time. **Running in production.**
-`Python` `Flask` `LLM API` `Web scraping` `Docker`
- 
-### 🏆 Automated scoring & reporting system
-Calculates sales team scores and generates performance reports automatically from raw sales data, with parallel processing of Excel files.
-`Python` `pandas` `openpyxl` `concurrent.futures`
- 
-### 👥 HR employee registration system (in development)
-Employee registration and management system for the HR department.
-`Python` `Flask` `SQLAlchemy` `PostgreSQL` `React`
- 
-### 🚀 Infrastructure
-CI/CD pipeline with GitHub Actions, deploying to a self-managed Windows Server cloud instance with Docker Compose.
- 
----
- 
-## 📫 Contact
- 
-- **LinkedIn:** [linkedin.com/in/matheus-monteiro-2b1056183](https://www.linkedin.com/in/matheus-monteiro-2b1056183/)
-- **Email:** carlosmathmonteiro@gmail.com
+🇧🇷 Português · 🇺🇸 English
+
+Olá, eu sou o Matheus Monteiro 👋
+
+Desenvolvedor Full Stack em uma empresa do setor financeiro no Rio de Janeiro, construindo plataformas internas de ponta a ponta: do banco de dados e da API até a interface em React e o servidor onde tudo roda. Hoje meu foco é backend em Python e integrações com IA.
+
+📚 Estudando atualmente: desenvolvimento e arquitetura de software com IA (RAG, MCP, fine-tuning, agentes de IA, engenharia de prompt e de contexto, avaliação de LLMs)
+
+🎓 Análise e Desenvolvimento de Sistemas @ Infnet (conclusão em dez/2026)
+
+🛠️ Stack
+Área	Tecnologias
+Backend	Python, Flask, SQLAlchemy, Flask-SocketIO, APIs REST, Node.js
+Frontend	React, JavaScript, TypeScript, HTML, CSS
+Dados	PostgreSQL, pandas, openpyxl, automação de Excel
+Infra & DevOps	CI/CD (GitHub Actions), Windows Server, Linux (Ubuntu), Docker, Docker Compose, Nginx, Gunicorn, Caddy, Git
+IA & Automação	API da Anthropic, Claude Code, agentes com LLM, web scraping, Selenium, Playwright
+Também já usei	Java, C#, .NET, Spring Boot (projetos acadêmicos)
+💼 O que construí no trabalho
+
+O código é privado, mas aqui está o que esses sistemas fazem e como foram construídos.
+
+🤖 Atendimento via WhatsApp com IA
+
+Atendimento automatizado no WhatsApp usando LLM, integrado a um scraper que busca dados no portal de um banco parceiro para responder os clientes em tempo real. Em produção. Python Flask API de LLM Web scraping Docker
+
+🏆 Sistema automatizado de pontuação e relatórios
+
+Calcula a pontuação dos times de vendas e gera relatórios de desempenho automaticamente a partir dos dados brutos, com processamento paralelo de arquivos Excel. Python pandas openpyxl concurrent.futures
+
+👥 Sistema de cadastro de funcionários do RH (em desenvolvimento)
+
+Sistema de cadastro e gestão de funcionários para o departamento pessoal. Python Flask SQLAlchemy PostgreSQL React
+
+🚀 Infraestrutura
+
+Pipeline de CI/CD com GitHub Actions e deploy em servidor Windows Server na nuvem, administrado por mim, com Docker Compose.
+
+📫 Contato
+LinkedIn: linkedin.com/in/matheus-monteiro-2b1056183
+Email: carlosmathmonteiro@gmail.com
